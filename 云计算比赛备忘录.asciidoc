@@ -1,6 +1,7 @@
 ### hbase
 * HBase基本概念与命令：[HBase入门精要-百闻不如](https://www.jianshu.com/p/6aeceb5d49cf)
 * HBase javaAPI：
-  * [HBase Java API](https://www.jianshu.com/p/7b9012e901be)
-  * [HBASE之JAVA API学习笔记](https://www.jianshu.com/p/91debf79cda3)
+   * [HBase Java API](https://www.jianshu.com/p/7b9012e901be)
+   * [HBASE之JAVA API学习笔记](https://www.jianshu.com/p/91debf79cda3)
+   * [Java代码实现对HBase的基本操作,包含常见错误处理](https://blog.csdn.net/leanaoo/article/details/83419669)
 * Hbase 与 MapReduce：[HBase Java API 03：HBase与MapReduce整合](https://www.jianshu.com/p/75e3465e7f64)
